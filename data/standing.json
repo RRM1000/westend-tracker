@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-11-28T13:11:28Z",
+ "generated_at": "2026-11-29T13:21:16Z",
  "days": 45,
  "shows": {
   "lion-king-lyceum": {
-   "performances": 62,
+   "performances": 61,
    "places": 29,
    "with_places": []
   },
   "cabaret-playhouse": {
-   "performances": 62,
+   "performances": 60,
    "places": 4,
    "with_places": [
     {
@@ -90,7 +90,7 @@
    ]
   },
   "stranger-things-phoenix": {
-   "performances": 44,
+   "performances": 45,
    "places": 53,
    "with_places": []
   },
