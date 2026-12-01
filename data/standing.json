@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T15:17:53Z",
+ "generated_at": "2026-12-01T23:01:19Z",
  "days": 45,
  "shows": {
   "lion-king-lyceum": {
@@ -28,7 +28,7 @@
    ]
   },
   "les-miserables-sondheim": {
-   "performances": 8,
+   "performances": 9,
    "places": 9,
    "with_places": [
     {
@@ -86,16 +86,23 @@
      "places": 1,
      "price": 20.0,
      "first_on_sale": "2026-11-27T13:55:32+00:00"
+    },
+    {
+     "starts_at": "2026-12-05T19:30:00",
+     "max_on_sale": 8,
+     "places": 8,
+     "price": 20.0,
+     "first_on_sale": "2026-12-01T23:01:05+00:00"
     }
    ]
   },
   "stranger-things-phoenix": {
-   "performances": 45,
+   "performances": 46,
    "places": 53,
    "with_places": []
   },
   "moulin-rouge-piccadilly": {
-   "performances": 44,
+   "performances": 45,
    "places": 32,
    "with_places": [
     {
@@ -157,7 +164,7 @@
    ]
   },
   "rent-tom-stoppard": {
-   "performances": 45,
+   "performances": 46,
    "places": 14,
    "with_places": [
     {
@@ -205,7 +212,7 @@
    ]
   },
   "cherry-orchard-harold-pinter": {
-   "performances": 41,
+   "performances": 42,
    "places": 33,
    "with_places": [
     {
@@ -491,7 +498,7 @@
    ]
   },
   "operation-mincemeat-fortune": {
-   "performances": 41,
+   "performances": 43,
    "places": 12,
    "with_places": [
     {
