@@ -1,14 +1,9 @@
 {
- "generated_at": "2026-12-01T23:01:19Z",
+ "generated_at": "2026-12-03T03:52:54Z",
  "days": 45,
  "shows": {
-  "lion-king-lyceum": {
-   "performances": 60,
-   "places": 29,
-   "with_places": []
-  },
   "cabaret-playhouse": {
-   "performances": 60,
+   "performances": 61,
    "places": 4,
    "with_places": [
     {
@@ -27,24 +22,15 @@
     }
    ]
   },
+  "lion-king-lyceum": {
+   "performances": 60,
+   "places": 29,
+   "with_places": []
+  },
   "les-miserables-sondheim": {
-   "performances": 9,
+   "performances": 7,
    "places": 9,
    "with_places": [
-    {
-     "starts_at": "2026-10-17T14:30:00",
-     "max_on_sale": 9,
-     "places": 9,
-     "price": 20.0,
-     "first_on_sale": "2026-10-17T08:36:45+00:00"
-    },
-    {
-     "starts_at": "2026-10-17T19:30:00",
-     "max_on_sale": 6,
-     "places": 6,
-     "price": 20.0,
-     "first_on_sale": "2026-10-16T09:05:48+00:00"
-    },
     {
      "starts_at": "2026-10-24T14:30:00",
      "max_on_sale": 9,
@@ -97,12 +83,12 @@
    ]
   },
   "stranger-things-phoenix": {
-   "performances": 46,
+   "performances": 48,
    "places": 53,
    "with_places": []
   },
   "moulin-rouge-piccadilly": {
-   "performances": 45,
+   "performances": 48,
    "places": 32,
    "with_places": [
     {
@@ -160,11 +146,18 @@
      "places": 32,
      "price": 35.88,
      "first_on_sale": "2026-11-28T13:04:04+00:00"
+    },
+    {
+     "starts_at": "2026-12-05T19:30:00",
+     "max_on_sale": 14,
+     "places": 32,
+     "price": 35.88,
+     "first_on_sale": "2026-12-03T03:46:12+00:00"
     }
    ]
   },
   "rent-tom-stoppard": {
-   "performances": 46,
+   "performances": 48,
    "places": 14,
    "with_places": [
     {
@@ -212,7 +205,7 @@
    ]
   },
   "cherry-orchard-harold-pinter": {
-   "performances": 42,
+   "performances": 45,
    "places": 33,
    "with_places": [
     {
@@ -498,7 +491,7 @@
    ]
   },
   "operation-mincemeat-fortune": {
-   "performances": 43,
+   "performances": 45,
    "places": 12,
    "with_places": [
     {
@@ -521,6 +514,27 @@
      "places": 12,
      "price": 22.5,
      "first_on_sale": "2026-11-27T13:51:53+00:00"
+    },
+    {
+     "starts_at": "2026-12-04T19:30:00",
+     "max_on_sale": 10,
+     "places": 12,
+     "price": 22.5,
+     "first_on_sale": "2026-12-03T03:47:55+00:00"
+    },
+    {
+     "starts_at": "2026-12-05T15:00:00",
+     "max_on_sale": 12,
+     "places": 12,
+     "price": 22.5,
+     "first_on_sale": "2026-12-03T03:48:02+00:00"
+    },
+    {
+     "starts_at": "2026-12-05T19:30:00",
+     "max_on_sale": 11,
+     "places": 12,
+     "price": 22.5,
+     "first_on_sale": "2026-12-03T03:48:10+00:00"
     }
    ]
   },
