@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-05T13:25:19Z",
+ "generated_at": "2026-12-06T13:19:27Z",
  "days": 45,
  "shows": {
   "lion-king-lyceum": {
-   "performances": 62,
+   "performances": 61,
    "places": 29,
    "with_places": []
   },
   "cabaret-playhouse": {
-   "performances": 62,
+   "performances": 60,
    "places": 4,
    "with_places": [
     {
@@ -90,7 +90,7 @@
    ]
   },
   "stranger-things-phoenix": {
-   "performances": 52,
+   "performances": 53,
    "places": 53,
    "with_places": []
   },
@@ -167,6 +167,13 @@
      "places": 32,
      "price": 35.88,
      "first_on_sale": "2026-12-03T03:46:12+00:00"
+    },
+    {
+     "starts_at": "2026-12-07T19:30:00",
+     "max_on_sale": 11,
+     "places": 32,
+     "price": 35.88,
+     "first_on_sale": "2026-12-06T13:13:06+00:00"
     }
    ]
   },
