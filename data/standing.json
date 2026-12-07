@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-06T13:19:27Z",
+ "generated_at": "2026-12-07T15:03:53Z",
  "days": 45,
  "shows": {
   "lion-king-lyceum": {
-   "performances": 61,
+   "performances": 60,
    "places": 29,
    "with_places": []
   },
@@ -28,7 +28,7 @@
    ]
   },
   "les-miserables-sondheim": {
-   "performances": 8,
+   "performances": 9,
    "places": 9,
    "with_places": [
     {
@@ -86,6 +86,13 @@
      "places": 8,
      "price": 20.0,
      "first_on_sale": "2026-12-01T23:01:05+00:00"
+    },
+    {
+     "starts_at": "2026-12-07T19:30:00",
+     "max_on_sale": 3,
+     "places": 3,
+     "price": 20.0,
+     "first_on_sale": "2026-12-07T15:03:03+00:00"
     }
    ]
   },
@@ -95,7 +102,7 @@
    "with_places": []
   },
   "moulin-rouge-piccadilly": {
-   "performances": 51,
+   "performances": 52,
    "places": 32,
    "with_places": [
     {
@@ -170,7 +177,7 @@
     },
     {
      "starts_at": "2026-12-07T19:30:00",
-     "max_on_sale": 11,
+     "max_on_sale": 17,
      "places": 32,
      "price": 35.88,
      "first_on_sale": "2026-12-06T13:13:06+00:00"
@@ -178,7 +185,7 @@
    ]
   },
   "rent-tom-stoppard": {
-   "performances": 52,
+   "performances": 53,
    "places": 14,
    "with_places": [
     {
@@ -568,7 +575,7 @@
    ]
   },
   "operation-mincemeat-fortune": {
-   "performances": 48,
+   "performances": 49,
    "places": 12,
    "with_places": [
     {
