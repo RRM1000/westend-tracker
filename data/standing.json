@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T15:39:31Z",
+ "generated_at": "2026-12-09T18:13:48Z",
  "days": 45,
  "shows": {
   "lion-king-lyceum": {
@@ -27,82 +27,13 @@
     }
    ]
   },
-  "les-miserables-sondheim": {
-   "performances": 9,
-   "places": 9,
-   "with_places": [
-    {
-     "starts_at": "2026-10-24T14:30:00",
-     "max_on_sale": 9,
-     "places": 9,
-     "price": 20.0,
-     "first_on_sale": "2026-10-24T09:00:15+00:00"
-    },
-    {
-     "starts_at": "2026-10-24T19:30:00",
-     "max_on_sale": 9,
-     "places": 9,
-     "price": 20.0,
-     "first_on_sale": "2026-10-24T09:00:21+00:00"
-    },
-    {
-     "starts_at": "2026-11-13T19:30:00",
-     "max_on_sale": 4,
-     "places": 4,
-     "price": 20.0,
-     "first_on_sale": "2026-11-13T12:28:29+00:00"
-    },
-    {
-     "starts_at": "2026-11-14T19:30:00",
-     "max_on_sale": 3,
-     "places": 3,
-     "price": 20.0,
-     "first_on_sale": "2026-11-14T11:40:17+00:00"
-    },
-    {
-     "starts_at": "2026-11-20T19:30:00",
-     "max_on_sale": 3,
-     "places": 3,
-     "price": 20.0,
-     "first_on_sale": "2026-11-20T12:57:06+00:00"
-    },
-    {
-     "starts_at": "2026-11-28T14:30:00",
-     "max_on_sale": 1,
-     "places": 1,
-     "price": 20.0,
-     "first_on_sale": "2026-11-27T13:55:32+00:00"
-    },
-    {
-     "starts_at": "2026-12-05T14:30:00",
-     "max_on_sale": 4,
-     "places": 4,
-     "price": 20.0,
-     "first_on_sale": "2026-12-05T13:24:19+00:00"
-    },
-    {
-     "starts_at": "2026-12-05T19:30:00",
-     "max_on_sale": 8,
-     "places": 8,
-     "price": 20.0,
-     "first_on_sale": "2026-12-01T23:01:05+00:00"
-    },
-    {
-     "starts_at": "2026-12-07T19:30:00",
-     "max_on_sale": 3,
-     "places": 3,
-     "price": 20.0,
-     "first_on_sale": "2026-12-07T15:03:03+00:00"
-    }
-   ]
-  },
   "stranger-things-phoenix": {
-   "performances": 54,
+   "performances": 56,
    "places": 53,
    "with_places": []
   },
   "moulin-rouge-piccadilly": {
-   "performances": 53,
+   "performances": 54,
    "places": 32,
    "with_places": [
     {
@@ -192,7 +123,7 @@
    ]
   },
   "rent-tom-stoppard": {
-   "performances": 54,
+   "performances": 55,
    "places": 14,
    "with_places": [
     {
@@ -240,7 +171,7 @@
    ]
   },
   "cherry-orchard-harold-pinter": {
-   "performances": 49,
+   "performances": 51,
    "places": 33,
    "with_places": [
     {
@@ -582,7 +513,7 @@
    ]
   },
   "operation-mincemeat-fortune": {
-   "performances": 51,
+   "performances": 52,
    "places": 12,
    "with_places": [
     {
@@ -626,6 +557,61 @@
      "places": 12,
      "price": 22.5,
      "first_on_sale": "2026-12-03T03:48:10+00:00"
+    }
+   ]
+  },
+  "les-miserables-sondheim": {
+   "performances": 7,
+   "places": 8,
+   "with_places": [
+    {
+     "starts_at": "2026-11-13T19:30:00",
+     "max_on_sale": 4,
+     "places": 4,
+     "price": 20.0,
+     "first_on_sale": "2026-11-13T12:28:29+00:00"
+    },
+    {
+     "starts_at": "2026-11-14T19:30:00",
+     "max_on_sale": 3,
+     "places": 3,
+     "price": 20.0,
+     "first_on_sale": "2026-11-14T11:40:17+00:00"
+    },
+    {
+     "starts_at": "2026-11-20T19:30:00",
+     "max_on_sale": 3,
+     "places": 3,
+     "price": 20.0,
+     "first_on_sale": "2026-11-20T12:57:06+00:00"
+    },
+    {
+     "starts_at": "2026-11-28T14:30:00",
+     "max_on_sale": 1,
+     "places": 1,
+     "price": 20.0,
+     "first_on_sale": "2026-11-27T13:55:32+00:00"
+    },
+    {
+     "starts_at": "2026-12-05T14:30:00",
+     "max_on_sale": 4,
+     "places": 4,
+     "price": 20.0,
+     "first_on_sale": "2026-12-05T13:24:19+00:00"
+    },
+    {
+     "starts_at": "2026-12-05T19:30:00",
+     "max_on_sale": 8,
+     "places": 8,
+     "price": 20.0,
+     "first_on_sale": "2026-12-01T23:01:05+00:00"
+    },
+    {
+     "starts_at": "2026-12-07T19:30:00",
+     "max_on_sale": 3,
+     "places": 3,
+     "price": 20.0,
+     "first_on_sale": "2026-12-07T15:03:03+00:00"
     }
    ]
   },
