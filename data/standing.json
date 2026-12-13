@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T21:18:43Z",
+ "generated_at": "2026-12-13T19:19:57Z",
  "days": 45,
  "shows": {
   "lion-king-lyceum": {
@@ -8,7 +8,7 @@
    "with_places": []
   },
   "cabaret-playhouse": {
-   "performances": 61,
+   "performances": 60,
    "places": 4,
    "with_places": [
     {
@@ -21,12 +21,12 @@
    ]
   },
   "stranger-things-phoenix": {
-   "performances": 59,
+   "performances": 62,
    "places": 53,
    "with_places": []
   },
   "moulin-rouge-piccadilly": {
-   "performances": 57,
+   "performances": 59,
    "places": 32,
    "with_places": [
     {
@@ -116,7 +116,7 @@
    ]
   },
   "rent-tom-stoppard": {
-   "performances": 58,
+   "performances": 60,
    "places": 14,
    "with_places": [
     {
@@ -164,7 +164,7 @@
    ]
   },
   "cherry-orchard-harold-pinter": {
-   "performances": 53,
+   "performances": 55,
    "places": 33,
    "with_places": [
     {
@@ -512,7 +512,7 @@
     },
     {
      "starts_at": "2026-12-16T14:30:00",
-     "max_on_sale": 4,
+     "max_on_sale": 5,
      "places": 15,
      "price": 20.5,
      "first_on_sale": "2026-12-11T21:16:32+00:00"
@@ -526,15 +526,36 @@
     },
     {
      "starts_at": "2026-12-17T19:30:00",
-     "max_on_sale": 3,
+     "max_on_sale": 4,
      "places": 15,
      "price": 20.5,
      "first_on_sale": "2026-12-11T21:16:47+00:00"
+    },
+    {
+     "starts_at": "2026-12-18T19:30:00",
+     "max_on_sale": 5,
+     "places": 15,
+     "price": 20.5,
+     "first_on_sale": "2026-12-13T19:17:53+00:00"
+    },
+    {
+     "starts_at": "2026-12-19T14:30:00",
+     "max_on_sale": 2,
+     "places": 15,
+     "price": 20.5,
+     "first_on_sale": "2026-12-13T19:17:58+00:00"
+    },
+    {
+     "starts_at": "2026-12-19T19:30:00",
+     "max_on_sale": 4,
+     "places": 15,
+     "price": 20.5,
+     "first_on_sale": "2026-12-13T19:18:08+00:00"
     }
    ]
   },
   "operation-mincemeat-fortune": {
-   "performances": 54,
+   "performances": 56,
    "places": 12,
    "with_places": [
     {
