@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-14T21:00:26Z",
+ "generated_at": "2026-12-16T00:32:24Z",
  "days": 45,
  "shows": {
   "lion-king-lyceum": {
-   "performances": 59,
+   "performances": 60,
    "places": 29,
    "with_places": []
   },
   "cabaret-playhouse": {
-   "performances": 61,
+   "performances": 62,
    "places": 4,
    "with_places": [
     {
@@ -120,13 +120,6 @@
    "places": 14,
    "with_places": [
     {
-     "starts_at": "2026-10-30T14:30:00",
-     "max_on_sale": 8,
-     "places": 14,
-     "price": 20.0,
-     "first_on_sale": "2026-10-30T11:04:08+00:00"
-    },
-    {
      "starts_at": "2026-11-07T19:30:00",
      "max_on_sale": 12,
      "places": 14,
@@ -167,27 +160,6 @@
    "performances": 56,
    "places": 33,
    "with_places": [
-    {
-     "starts_at": "2026-10-30T19:30:00",
-     "max_on_sale": 23,
-     "places": 33,
-     "price": 20.5,
-     "first_on_sale": "2026-10-30T11:06:21+00:00"
-    },
-    {
-     "starts_at": "2026-10-31T14:30:00",
-     "max_on_sale": 19,
-     "places": 33,
-     "price": 20.5,
-     "first_on_sale": "2026-10-30T11:06:27+00:00"
-    },
-    {
-     "starts_at": "2026-10-31T19:30:00",
-     "max_on_sale": 25,
-     "places": 33,
-     "price": 20.5,
-     "first_on_sale": "2026-10-30T11:06:32+00:00"
-    },
     {
      "starts_at": "2026-11-03T19:30:00",
      "max_on_sale": 25,
@@ -555,7 +527,7 @@
    ]
   },
   "operation-mincemeat-fortune": {
-   "performances": 57,
+   "performances": 61,
    "places": 12,
    "with_places": [
     {
