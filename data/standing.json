@@ -1,14 +1,9 @@
 {
- "generated_at": "2026-12-16T15:43:27Z",
+ "generated_at": "2026-12-17T11:23:03Z",
  "days": 45,
  "shows": {
-  "lion-king-lyceum": {
-   "performances": 60,
-   "places": 29,
-   "with_places": []
-  },
   "cabaret-playhouse": {
-   "performances": 62,
+   "performances": 63,
    "places": 4,
    "with_places": [
     {
@@ -20,8 +15,13 @@
     }
    ]
   },
+  "lion-king-lyceum": {
+   "performances": 60,
+   "places": 29,
+   "with_places": []
+  },
   "stranger-things-phoenix": {
-   "performances": 62,
+   "performances": 61,
    "places": 53,
    "with_places": []
   },
@@ -157,7 +157,7 @@
    ]
   },
   "cherry-orchard-harold-pinter": {
-   "performances": 56,
+   "performances": 57,
    "places": 33,
    "with_places": [
     {
