@@ -1,9 +1,14 @@
 {
- "generated_at": "2026-12-17T11:23:03Z",
+ "generated_at": "2026-12-18T10:46:21Z",
  "days": 45,
  "shows": {
+  "lion-king-lyceum": {
+   "performances": 60,
+   "places": 29,
+   "with_places": []
+  },
   "cabaret-playhouse": {
-   "performances": 63,
+   "performances": 62,
    "places": 4,
    "with_places": [
     {
@@ -15,18 +20,13 @@
     }
    ]
   },
-  "lion-king-lyceum": {
-   "performances": 60,
-   "places": 29,
-   "with_places": []
-  },
   "stranger-things-phoenix": {
    "performances": 61,
    "places": 53,
    "with_places": []
   },
   "moulin-rouge-piccadilly": {
-   "performances": 61,
+   "performances": 60,
    "places": 32,
    "with_places": [
     {
@@ -116,7 +116,7 @@
    ]
   },
   "rent-tom-stoppard": {
-   "performances": 62,
+   "performances": 61,
    "places": 14,
    "with_places": [
     {
@@ -527,7 +527,7 @@
    ]
   },
   "operation-mincemeat-fortune": {
-   "performances": 61,
+   "performances": 60,
    "places": 12,
    "with_places": [
     {
