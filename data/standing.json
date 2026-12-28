@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-27T11:23:21Z",
+ "generated_at": "2026-12-28T13:12:44Z",
  "days": 45,
  "shows": {
   "lion-king-lyceum": {
-   "performances": 61,
+   "performances": 60,
    "places": 29,
    "with_places": []
   },
   "stranger-things-phoenix": {
-   "performances": 51,
+   "performances": 50,
    "places": 53,
    "with_places": []
   },
   "moulin-rouge-piccadilly": {
-   "performances": 62,
+   "performances": 61,
    "places": 32,
    "with_places": [
     {
@@ -106,6 +106,27 @@
      "places": 32,
      "price": 35.88,
      "first_on_sale": "2026-12-27T11:17:01+00:00"
+    },
+    {
+     "starts_at": "2026-12-28T14:30:00",
+     "max_on_sale": 9,
+     "places": 32,
+     "price": 20.5,
+     "first_on_sale": "2026-12-28T13:05:56+00:00"
+    },
+    {
+     "starts_at": "2026-12-28T19:30:00",
+     "max_on_sale": 2,
+     "places": 32,
+     "price": 30.75,
+     "first_on_sale": "2026-12-28T13:06:03+00:00"
+    },
+    {
+     "starts_at": "2026-12-29T19:30:00",
+     "max_on_sale": 3,
+     "places": 32,
+     "price": 35.88,
+     "first_on_sale": "2026-12-28T13:06:10+00:00"
     }
    ]
   },
@@ -154,6 +175,20 @@
      "places": 14,
      "price": 20.0,
      "first_on_sale": "2026-12-23T11:30:32+00:00"
+    },
+    {
+     "starts_at": "2026-12-28T14:30:00",
+     "max_on_sale": 4,
+     "places": 14,
+     "price": 20.0,
+     "first_on_sale": "2026-12-28T13:07:06+00:00"
+    },
+    {
+     "starts_at": "2026-12-28T19:30:00",
+     "max_on_sale": 11,
+     "places": 14,
+     "price": 20.0,
+     "first_on_sale": "2026-12-28T13:07:15+00:00"
     }
    ]
   },
@@ -258,6 +293,13 @@
      "places": 12,
      "price": 22.5,
      "first_on_sale": "2026-12-27T11:19:38+00:00"
+    },
+    {
+     "starts_at": "2027-01-02T15:00:00",
+     "max_on_sale": 10,
+     "places": 12,
+     "price": 22.5,
+     "first_on_sale": "2026-12-28T13:08:48+00:00"
     }
    ]
   },
@@ -278,13 +320,6 @@
    "performances": 52,
    "places": 35,
    "with_places": [
-    {
-     "starts_at": "2026-11-12T19:30:00",
-     "max_on_sale": 29,
-     "places": 33,
-     "price": 20.5,
-     "first_on_sale": "2026-11-06T12:13:52+00:00"
-    },
     {
      "starts_at": "2026-11-13T19:30:00",
      "max_on_sale": 24,
