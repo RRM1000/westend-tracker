@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T12:24:30Z",
+ "generated_at": "2026-12-30T11:56:36Z",
  "days": 45,
  "shows": {
   "lion-king-lyceum": {
@@ -8,21 +8,14 @@
    "with_places": []
   },
   "stranger-things-phoenix": {
-   "performances": 48,
+   "performances": 46,
    "places": 53,
    "with_places": []
   },
   "moulin-rouge-piccadilly": {
-   "performances": 60,
+   "performances": 59,
    "places": 32,
    "with_places": [
-    {
-     "starts_at": "2026-11-14T19:30:00",
-     "max_on_sale": 12,
-     "places": 32,
-     "price": 35.88,
-     "first_on_sale": "2026-11-14T11:33:28+00:00"
-    },
     {
      "starts_at": "2026-11-20T19:30:00",
      "max_on_sale": 24,
@@ -134,11 +127,25 @@
      "places": 32,
      "price": 35.88,
      "first_on_sale": "2026-12-29T12:18:21+00:00"
+    },
+    {
+     "starts_at": "2026-12-31T16:00:00",
+     "max_on_sale": 6,
+     "places": 32,
+     "price": 35.88,
+     "first_on_sale": "2026-12-30T11:50:39+00:00"
+    },
+    {
+     "starts_at": "2027-01-02T14:30:00",
+     "max_on_sale": 16,
+     "places": 32,
+     "price": 35.88,
+     "first_on_sale": "2026-12-30T11:50:45+00:00"
     }
    ]
   },
   "rent-tom-stoppard": {
-   "performances": 60,
+   "performances": 59,
    "places": 14,
    "with_places": [
     {
@@ -203,11 +210,25 @@
      "places": 14,
      "price": 20.0,
      "first_on_sale": "2026-12-29T12:18:59+00:00"
+    },
+    {
+     "starts_at": "2026-12-30T14:30:00",
+     "max_on_sale": 14,
+     "places": 14,
+     "price": 20.0,
+     "first_on_sale": "2026-12-30T11:51:13+00:00"
+    },
+    {
+     "starts_at": "2026-12-30T19:30:00",
+     "max_on_sale": 14,
+     "places": 14,
+     "price": 20.0,
+     "first_on_sale": "2026-12-30T11:51:18+00:00"
     }
    ]
   },
   "operation-mincemeat-fortune": {
-   "performances": 61,
+   "performances": 60,
    "places": 12,
    "with_places": [
     {
@@ -334,20 +355,6 @@
    "performances": 52,
    "places": 35,
    "with_places": [
-    {
-     "starts_at": "2026-11-14T14:30:00",
-     "max_on_sale": 28,
-     "places": 33,
-     "price": 20.5,
-     "first_on_sale": "2026-11-07T11:20:11+00:00"
-    },
-    {
-     "starts_at": "2026-11-14T19:30:00",
-     "max_on_sale": 26,
-     "places": 33,
-     "price": 20.5,
-     "first_on_sale": "2026-11-07T11:20:17+00:00"
-    },
     {
      "starts_at": "2026-11-17T19:30:00",
      "max_on_sale": 14,
@@ -697,20 +704,54 @@
      "places": 15,
      "price": 20.5,
      "first_on_sale": "2026-12-29T12:22:34+00:00"
+    },
+    {
+     "starts_at": "2027-01-06T14:30:00",
+     "max_on_sale": 6,
+     "places": 15,
+     "price": 20.5,
+     "first_on_sale": "2026-12-30T11:54:41+00:00"
+    },
+    {
+     "starts_at": "2027-01-06T19:30:00",
+     "max_on_sale": 4,
+     "places": 15,
+     "price": 20.5,
+     "first_on_sale": "2026-12-30T11:54:48+00:00"
+    }
+   ]
+  },
+  "hamilton-victoria-palace": {
+   "performances": 3,
+   "places": 10,
+   "with_places": [
+    {
+     "starts_at": "2026-11-21T19:30:00",
+     "max_on_sale": 10,
+     "places": 10,
+     "price": 12.5,
+     "first_on_sale": "2026-11-20T12:56:18+00:00"
+    },
+    {
+     "starts_at": "2026-12-27T14:30:00",
+     "max_on_sale": 8,
+     "places": 8,
+     "price": 12.5,
+     "first_on_sale": "2026-12-27T11:21:31+00:00"
+    },
+    {
+     "starts_at": "2026-12-27T19:30:00",
+     "max_on_sale": 10,
+     "places": 10,
+     "price": 12.5,
+     "first_on_sale": "2026-12-27T11:21:36+00:00"
     }
    ]
   },
   "les-miserables-sondheim": {
-   "performances": 19,
+   "performances": 18,
    "places": 15,
    "with_places": [
-    {
-     "starts_at": "2026-11-14T19:30:00",
-     "max_on_sale": 3,
-     "places": 3,
-     "price": 20.0,
-     "first_on_sale": "2026-11-14T11:40:17+00:00"
-    },
     {
      "starts_at": "2026-11-20T19:30:00",
      "max_on_sale": 3,
@@ -826,7 +867,7 @@
     {
      "starts_at": "2026-12-30T14:30:00",
      "max_on_sale": 9,
-     "places": 9,
+     "places": 10,
      "price": 20.0,
      "first_on_sale": "2026-12-24T11:36:00+00:00"
     },
@@ -836,33 +877,6 @@
      "places": 10,
      "price": 20.0,
      "first_on_sale": "2026-12-24T11:36:05+00:00"
-    }
-   ]
-  },
-  "hamilton-victoria-palace": {
-   "performances": 3,
-   "places": 10,
-   "with_places": [
-    {
-     "starts_at": "2026-11-21T19:30:00",
-     "max_on_sale": 10,
-     "places": 10,
-     "price": 12.5,
-     "first_on_sale": "2026-11-20T12:56:18+00:00"
-    },
-    {
-     "starts_at": "2026-12-27T14:30:00",
-     "max_on_sale": 8,
-     "places": 8,
-     "price": 12.5,
-     "first_on_sale": "2026-12-27T11:21:31+00:00"
-    },
-    {
-     "starts_at": "2026-12-27T19:30:00",
-     "max_on_sale": 10,
-     "places": 10,
-     "price": 12.5,
-     "first_on_sale": "2026-12-27T11:21:36+00:00"
     }
    ]
   }
