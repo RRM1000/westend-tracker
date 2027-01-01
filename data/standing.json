@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-12-31T12:17:16Z",
+ "generated_at": "2027-01-01T12:33:14Z",
  "days": 45,
  "shows": {
+  "lion-king-lyceum": {
+   "performances": 61,
+   "places": 29,
+   "with_places": []
+  },
+  "stranger-things-phoenix": {
+   "performances": 45,
+   "places": 53,
+   "with_places": []
+  },
   "moulin-rouge-piccadilly": {
    "performances": 61,
    "places": 32,
@@ -149,7 +159,7 @@
    ]
   },
   "rent-tom-stoppard": {
-   "performances": 60,
+   "performances": 61,
    "places": 14,
    "with_places": [
     {
@@ -362,18 +372,8 @@
     }
    ]
   },
-  "lion-king-lyceum": {
-   "performances": 60,
-   "places": 29,
-   "with_places": []
-  },
-  "stranger-things-phoenix": {
-   "performances": 45,
-   "places": 53,
-   "with_places": []
-  },
   "cherry-orchard-harold-pinter": {
-   "performances": 53,
+   "performances": 54,
    "places": 35,
    "with_places": [
     {
