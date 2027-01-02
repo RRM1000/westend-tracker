@@ -1,19 +1,19 @@
 {
- "generated_at": "2027-01-01T12:33:14Z",
+ "generated_at": "2027-01-02T11:37:54Z",
  "days": 45,
  "shows": {
   "lion-king-lyceum": {
-   "performances": 61,
+   "performances": 62,
    "places": 29,
    "with_places": []
   },
   "stranger-things-phoenix": {
-   "performances": 45,
+   "performances": 44,
    "places": 53,
    "with_places": []
   },
   "moulin-rouge-piccadilly": {
-   "performances": 61,
+   "performances": 62,
    "places": 32,
    "with_places": [
     {
@@ -155,11 +155,18 @@
      "places": 32,
      "price": 35.88,
      "first_on_sale": "2026-12-31T12:11:32+00:00"
+    },
+    {
+     "starts_at": "2027-01-09T14:30:00",
+     "max_on_sale": 8,
+     "places": 32,
+     "price": 35.88,
+     "first_on_sale": "2027-01-02T11:31:19+00:00"
     }
    ]
   },
   "rent-tom-stoppard": {
-   "performances": 61,
+   "performances": 62,
    "places": 14,
    "with_places": [
     {
@@ -238,6 +245,20 @@
      "places": 14,
      "price": 20.0,
      "first_on_sale": "2026-12-30T11:51:18+00:00"
+    },
+    {
+     "starts_at": "2027-01-02T14:30:00",
+     "max_on_sale": 11,
+     "places": 14,
+     "price": 20.0,
+     "first_on_sale": "2027-01-02T11:31:32+00:00"
+    },
+    {
+     "starts_at": "2027-01-02T19:30:00",
+     "max_on_sale": 9,
+     "places": 14,
+     "price": 20.0,
+     "first_on_sale": "2027-01-02T11:31:39+00:00"
     }
    ]
   },
@@ -360,7 +381,7 @@
    ]
   },
   "cabaret-playhouse": {
-   "performances": 61,
+   "performances": 62,
    "places": 4,
    "with_places": [
     {
@@ -373,16 +394,9 @@
    ]
   },
   "cherry-orchard-harold-pinter": {
-   "performances": 54,
+   "performances": 55,
    "places": 35,
    "with_places": [
-    {
-     "starts_at": "2026-11-17T19:30:00",
-     "max_on_sale": 14,
-     "places": 33,
-     "price": 20.5,
-     "first_on_sale": "2026-11-13T12:26:57+00:00"
-    },
     {
      "starts_at": "2026-11-18T14:30:00",
      "max_on_sale": 15,
@@ -701,7 +715,7 @@
     {
      "starts_at": "2027-01-02T14:30:00",
      "max_on_sale": 11,
-     "places": 25,
+     "places": 35,
      "price": 20.5,
      "first_on_sale": "2026-12-26T11:14:03+00:00"
     },
@@ -739,6 +753,34 @@
      "places": 25,
      "price": 20.5,
      "first_on_sale": "2026-12-30T11:54:48+00:00"
+    },
+    {
+     "starts_at": "2027-01-07T19:30:00",
+     "max_on_sale": 5,
+     "places": 25,
+     "price": 20.5,
+     "first_on_sale": "2027-01-02T11:35:27+00:00"
+    },
+    {
+     "starts_at": "2027-01-08T19:30:00",
+     "max_on_sale": 4,
+     "places": 25,
+     "price": 20.5,
+     "first_on_sale": "2027-01-02T11:35:33+00:00"
+    },
+    {
+     "starts_at": "2027-01-09T14:30:00",
+     "max_on_sale": 5,
+     "places": 25,
+     "price": 20.5,
+     "first_on_sale": "2027-01-02T11:35:40+00:00"
+    },
+    {
+     "starts_at": "2027-01-09T19:30:00",
+     "max_on_sale": 4,
+     "places": 25,
+     "price": 20.5,
+     "first_on_sale": "2027-01-02T11:35:47+00:00"
     }
    ]
   },
